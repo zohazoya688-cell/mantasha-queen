@@ -1,0 +1,6 @@
+{
+  "name": "Manty Queen",
+  "description": "Manty Queen — Luxury online boutique for women's clothing, embroidered abayas, evening gowns, fine jewelry, beauty, skincare, and silk scarves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
